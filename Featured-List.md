@@ -4,7 +4,7 @@
 * Validations are in place to make sure correct data is entered in sign-up and log-in forms.
 * Users are able to Log-In with their email and password and data will be validated and authenticated with back-end server.
 * Only Users that are logged-in are able to book resorts, host their resort, and access their profile page.
-* Users that are **not** logged-in are able to view resorts.
+* Users that are **not** logged-in are able to **only** view resorts.
 
 ## Resorts
 
@@ -25,7 +25,7 @@
 * A user consist of username, email, bio, nationality, and date joined. 
 * Logged-In Users have a profile page
 * Logged-In Users can update their profile page.
-* Profile pages consist of their information and their bookings.
+* Profile pages consist of their information and their bookings, and their own Resorts.
 
 ## Resort Search (Bonus)
 
